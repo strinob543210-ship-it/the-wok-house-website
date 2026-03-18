@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>THE WOK HOUSE</title>
+<style>
+  body { font-family: Arial, sans-serif; margin:0; padding:0; background:#fafafa; color:#333; }
+  header { background:#b71c1c; color:#fff; padding:1rem; text-align:center; }
+  nav { background:#d32f2f; display:flex; justify-content:center; gap:1rem; padding:0.8rem 0; }
+  nav a { color:#fff; text-decoration:none; font-weight:bold; cursor:pointer; }
+  nav a.active { text-decoration:underline; }
+  main { max-width:900px; margin:1rem auto; padding:0 1rem; }
+  section { display:none; }
+  section.active { display:block; }
+  h1,h2,h3 { color:#b71c1c; }
+  ul { list-style:none; padding-left:0; }
+  .stars { color:#fbc02d; }
+  .rating-count { color:grey; margin-left:0.3rem; font-size:0.9rem; }
+  .menu-item, .review { margin-bottom:1rem; }
+  img { max-width:100%; border-radius:6px; }
+  .review-images img { max-width:100px; margin-right:0.5rem; border-radius:6px; }
+  .btn { background:#b71c1c; color:#fff; border:none; padding:0.7rem 1.2rem; border-radius:4px; font-weight:bold; cursor:pointer; margin-top:1rem; }
+  .btn:hover { background:#d32f2f; }
+  @media (max-width:600px) { nav { flex-wrap:wrap; } }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>THE WOK HOUSE</h1>
+  <p>Chinese restaurant · ₹200–400 · Open · Closes 10:30 pm · 5 min walk</p>
+  <p><span class="stars">★★★★☆</span> <span class="rating-count">(173 reviews)</span></p>
+</header>
+
+<nav>
+  <a href="#" data-tab="overview" class="active">Overview</a>
+  <a href="#" data-tab="menu">Menu</a>
+  <a href="#" data-tab="reviews">Reviews</a>
+  <a href="#" data-tab="photos">Photos</a>
+  <a href="#" data-tab="contact">Contact</a>
+</nav>
+
+<main>
+  <section id="overview" class="active">
+    <h2>Overview</h2>
+    <p>Relaxed food joint serving Chinese cuisine as well as thukpa noodle dishes and momo dumplings.</p>
+    <h3>Know before you go</h3>
+    <ul>
+      <li>Portions are good, so one plate of momos or fried rice can be enough for 2-3 people.</li>
+      <li>It's a non-AC spot, but smokers can use the outer seating area.</li>
+    </ul>
+    <h3>Popular times (Wednesday)</h3>
+    <p>6pm: Usually not too busy. Usually up to 15 mins wait.</p>
+    <p>Peak wait up to 30 mins from 8:00 pm – 9:00 pm. People typically spend 20 min to 1 hr here.</p>
+    <button class="btn" onclick="showTab('menu')">Order Online</button>
+  </section>
+
+  <section id="menu">
+    <h2>Menu</h2>
+
+    <h3>Soups</h3>
+    <ul>
+      <li>Veg Sweet Corn Soup - ₹180.00</li>
+      <li>Veg Manchow Soup - ₹180.00</li>
+      <li>Veg Hot And Sour Soup - ₹180.00</li>
+      <li>Veg Talumein Soup - ₹180.00</li>
+      <li>Chicken Sweet Corn Soup - ₹220.00</li>
+      <li>Chicken Hot And Sour Soup - ₹220.00</li>
+      <li>Chicken Manchow Soup - ₹220.00</li>
+      <li>Chicken Talumein Soup - ₹220.00</li>
+    </ul>
+
+    <h3>Phaley and Rolls</h3>
+    <ul>
+      <li>Veg Phaley [2 Pieces] - Fried Tibetan bread stuffed with fresh vegetables, served with a spicy dipping sauce. ₹160.00</li>
+      <li>Chicken Phaley [2 Pieces] - Fried Tibetan bread stuffed with a spiced minced chicken, served with spicy dipping sauce. ₹179.00</li>
+      <li>Veg Spring Roll - Deep fried thin rolls infused with freshly chopped vegetables and herbs, served with spicy dipping sauce. ₹180.00</li>
+      <li>Chicken Spring Roll - Deep fried thin rolls with chicken slices and freshly chopped vegetables, spicy sauce. ₹220.00</li>
+      <li>Pork Spring Roll - Deep fried thin rolls with pork slices, vegetables, herbs, and spicy sauce. ₹240.00</li>
+    </ul>
+
+    <h3>Momos</h3>
+    <ul>
+      <li>Ting Momos [2 Pieces] With Pork Shyapta - Fluffy Tibetan steamed buns with spicy pork gravy. ₹219.00</li>
+      <li>Veg Steamed Momos [8 Pieces] - Delicate dumplings filled with vegetables and herbs, spicy sauce. ₹115.00</li>
+      <li>Veg Fried Momos [8 Pieces] - Golden fried dumplings with fresh vegetables and herbs, spicy sauce. ₹140.00</li>
+      <li>Veg Chilli Momos [8 Pieces] - Spicy fried dumplings tossed with tomato, pepper, onion. ₹160.00</li>
+      <li>Veg Pan Fried Momos In Hot Garlic Sauce [8 Pieces] - Pan fried dumplings tossed in sweet and spicy garlic sauce. ₹160.00</li>
+      <li>Ting Momos [2 Pieces] With Aloo Dum - Tibetan steamed buns with authentic Nepali aloo dum and spicy sauce. ₹155.00</li>
+      <li>Chicken Steamed Momos [8 Pieces] - Juicy dumplings with minced chicken, spicy sauce. ₹159.00</li>
+      <li>Chicken Fried Momos [8 Pieces] - Crispy dumplings with seasoned minced chicken, spicy sauce. ₹179.00</li>
+      <li>Chicken Chilli Momos [8 Pieces] - Spicy fried dumplings with chicken and herbs. ₹229.00</li>
+      <li>Chicken Pan Fried Momos In Hot Garlic Sauce [8 Pieces] - Pan fried chicken dumplings in garlic sauce. ₹229.00</li>
+      <li>Pork Steamed Momos [8 Pieces] - Juicy dumplings with minced pork and aromatic spices, spicy sauce. ₹185.00</li>
+      <li>Pork Fried Momos [8 Pieces] - Fried pork dumplings with spicy sauce. ₹215.00</li>
+      <li>Pork Chilli Momos [8 Pieces] - Spicy pork dumplings. ₹249.00</li>
+      <li>Pork Pan Fried Momos In Hot Garlic Sauce [8 Pieces] - Pan fried pork dumplings in garlic sauce. ₹249.00</li>
+      <li>Ting Momos [2 Pieces] With Chicken Shyapta - Tibetan steamed buns with spicy chicken gravy. ₹199.00</li>
+    </ul>
+
+    <h3>Rice and Noodles</h3>
+    <ul>
+      <li>Chicken Hakka Noodles - ₹239.00</li>
+      <li>Pork Hakka Noodles - ₹259.00</li>
+      <li>Mixed Hakka Noodles - ₹289.00</li>
+      <li>Veg Fried Rice - ₹159.00</li>
+      <li>Egg Fried Rice - ₹179.00</li>
+      <li>Chicken Fried Rice - ₹239.00</li>
+      <li>Pork Fried Rice - ₹259.00</li>
+      <li>Mixed Fried Rice - ₹289.00</li>
+      <li>Veg Hakka Noodles - ₹159.00</li>
+      <li>Egg Hakka Noodles - ₹179.00</li>
+    </ul>
+
+    <h3>Main Course</h3>
+    <ul>
+      <li>Roasted Pork Chilli Dry [Full, 8 Pieces] - ₹329.00</li>
+      <li>Crispy Pork Belly - ₹299.00</li>
+      <li>Paneer Chilli - ₹240.00</li>
+      <li>Baby Corn Chilli - ₹240.00</li>
+      <li>Aloo Dum (Nepali style spicy) - ₹90.00</li>
+      <li>Deep fried buttered chicken drumsticks tossed in homemade spicy garlic sauce - ₹280.00</li>
+      <li>Pork Chilli - ₹299.00</li>
+      <li>Garlic Pork - ₹299.00</li>
+      <li>Sweet And Sour Pork - ₹299.00</li>
+      <li>Pork Manchurian - ₹299.00</li>
+      <li>Chilli Chicken - ₹260.00</li>
+      <li>Spicy Honey Chicken - ₹260.00</li>
+      <li>Garlic Chicken - ₹260.00</li>
+      <li>Lemon Chicken - ₹260.00</li>
+      <li>Sweet And Sour Chicken - ₹260.00</li>
+      <li>Chicken Manchurian - ₹260.00</li>
+      <li>Schezwan Chicken - ₹260.00</li>
+      <li>Oyster Chicken - ₹260.00</li>
+      <li>Drums Of Heaven [6 Pieces] - ₹280.00</li>
+    </ul>
+  </section>
+
+  <section id="reviews">
+    <h2>Customer Reviews</h2>
+    <p><strong>4.5 stars from 173 reviews</strong></p>
+    <div class="review">
+      <h3>Janhabi Roy kayet</h3>
+      <p>"The food was awesome. The environment is nice too for spending quality time. The service was good. We tried shio Ramen and the flavour was delicious..."</p>
+    </div>
+    <div class="review">
+      <h3>SAGNIK SAHA</h3>
+      <p>"Great taste and service is good but they don't serve the lowest cost item in the menu that is chicken taipo (Rs 80)..."</p>
+    </div>
+    <div class="review">
+      <h3>Rosie</h3>
+      <p>"Delicious, authentic food and welcoming service. It's also a really nice retreat from the busy roads. We loved the food so much we came back again. Thanks :)..."</p>
+    </div>
+  </section>
+
+  <section id="photos">
+    <h2>Photos</h2>
+    <img src="https://lh5.googleusercontent.com/p/AF1QipMx0l7OuyzuMHZLot-WzTcWQAjy_h0h-dPMprcT=w408-h272-k-no" alt="Momos" />
+    <img src="https://lh5.googleusercontent.com/p/AF1QipNv2fGysW-HNilzoPEVR8H3veMpSHGz4JPhGOCI=w408-h272-k-no" alt="Restaurant exterior" />
+    <img src="https://lh5.googleusercontent.com/p/AF1QipP_Wdx-M_PbKdSYPFhglA04iGcTx1iqadcNwH3F=w408-h272-k-no" alt="Noodles and chicken wings" />
+  </section>
+
+  <section id="contact">
+    <h2>Contact & Location</h2>
+    <p><strong>Address:</strong> Bipin Pal Sarani Rd, opposite Union Bank of India ATM, College Para, Subhas Pally, Siliguri, West Bengal 734001</p>
+    <p><strong>Phone:</strong> 095478 29970 (WhatsApp available)</p>
+
+    <h3>Service Options</h3>
+    <ul>
+      <li>Kerbside pickup</li>
+      <li>Delivery</li>
+      <li>Dine-in</li>
+      <li>No-contact delivery</li>
+      <li>Takeaway</li>
+    </ul>
+
+    <h3>Popular For</h3>
+    <ul>
+      <li>Lunch</li>
+      <li>Dinner</li>
+      <li>Solo dining</li>
+    </ul>
+
+    <h3>Accessibility</h3>
+    <p>Wheelchair-accessible seating: No</p>
+
+    <h3>Offerings</h3>
+    <ul>
+      <li>All you can eat</li>
+      <li>Quick bite</li>
+      <li>Cuisine</li>
+      <li>Coffee</li>
+      <li>Small plates</li>
+    </ul>
+
+    <h3>Dining Options</h3>
+    <ul>
+      <li>Breakfast</li>
+      <li>Brunch</li>
+      <li>Lunch</li>
+      <li>Dinner</li>
+      <li>Catering</li>
+      <li>Dessert</li>
+      <li>Seating</li>
+      <li>Table service</li>
+    </ul>
+
+    <h3>Atmosphere</h3>
+    <ul>
+      <li>Casual</li>
+    </ul>
+
+    <h3>Crowd</h3>
+    <ul>
+      <li>Family friendly</li>
+      <li>Groups</li>
+      <li>LGBTQ+ friendly</li>
+    </ul>
+
+    <h3>Planning</h3>
+    <ul>
+      <li>Accepts reservations</li>
+    </ul>
+
+    <h3>Payments</h3>
+    <ul>
+      <li>Debit cards</li>
+      <li>Google Pay</li>
+      <li>NFC mobile payments</li>
+    </ul>
+
+    <h3>Children</h3>
+    <p>Good for kids</p>
+
+    <h3>Parking</h3>
+    <p>Free parking lot & Parking available</p>
+  </section>
+</main>
+
+<script>
+  // Tabs toggle functionality
+  const navLinks = document.querySelectorAll('nav a');
+  const sections = document.querySelectorAll('main section');
+
+  navLinks.forEach(link => {
+    link.addEventListener('click', e => {
+      e.preventDefault();
+      showTab(link.dataset.tab);
+    });
+  });
+
+  function showTab(tabId) {
+    navLinks.forEach(l => l.classList.remove('active'));
+    sections.forEach(s => s.classList.remove('active'));
+    document.querySelector(`nav a[data-tab="${tabId}"]`).classList.add('active');
+    document.getElementById(tabId).classList.add('active');
+  }
+</script>
+
+</body>
+</html>
